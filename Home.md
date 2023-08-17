@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+* [0817 회의록](https://github.com/inslog94/project/wiki/0817-%ED%9A%8C%EC%9D%98%EB%A1%9D) 
