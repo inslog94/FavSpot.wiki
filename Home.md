@@ -6,3 +6,4 @@
 * 📝[230825 회의록](https://github.com/inslog94/project/wiki/230825-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * 📝[230828 회의록](https://github.com/inslog94/project/wiki/230828-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * 📝[230829 회의록](https://github.com/inslog94/FavSpot/wiki/230829-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+* 📝[230830 회의록](https://github.com/inslog94/FavSpot/wiki/230830-%ED%9A%8C%EC%9D%98%EB%A1%9D)
