@@ -15,4 +15,4 @@
 <br>
 
 ## 고도화 일지
-* 🔧 [230908 TIL](https://github.com/inslog94/FavSpot/wiki/230908-Today-I-Learned)
+* 🔧 [230908 TIL](https://github.com/inslog94/FavSpot/wiki/230908-TIL)
