@@ -12,7 +12,6 @@
 <br>
 
 ***
-<br>
 
 ## 고도화 기록
 * 📖 [230908 개발일지](https://github.com/inslog94/FavSpot/wiki/230908-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
