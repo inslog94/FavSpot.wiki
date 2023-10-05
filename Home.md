@@ -39,5 +39,5 @@
 * 🔧 [230927 TIL](https://github.com/inslog94/FavSpot/wiki/230927-TIL)
 * 📖 [231004 개발일지](https://github.com/inslog94/FavSpot/wiki/231004-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 🔧 [231004 TIL](https://github.com/inslog94/FavSpot/wiki/231004-TIL)
-* 📖 
+* 📖 [231005 개발일지](https://github.com/inslog94/FavSpot/wiki/231005-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 🔧 [231005 TIL](https://github.com/inslog94/FavSpot/wiki/231005-TIL)
