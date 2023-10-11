@@ -32,6 +32,7 @@
 * [231006 개발일지](https://github.com/inslog94/FavSpot/wiki/231006-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * [231009 개발일지](https://github.com/inslog94/FavSpot/wiki/231009-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * [231010 개발일지](https://github.com/inslog94/FavSpot/wiki/231010-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* [231011 개발일지](https://github.com/inslog94/FavSpot/wiki/231011-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 ## 
 
