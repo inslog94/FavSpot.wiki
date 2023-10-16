@@ -59,4 +59,4 @@
 * [231011 TIL](https://github.com/inslog94/FavSpot/wiki/231011-TIL)
 * [231012 TIL](https://github.com/inslog94/FavSpot/wiki/231012-TIL)
 * [231013 TIL](https://github.com/inslog94/FavSpot/wiki/231013-TIL)
-* [231013 TIL](https://github.com/inslog94/FavSpot/wiki/231016-TIL)
+* [231016 TIL](https://github.com/inslog94/FavSpot/wiki/231016-TIL)
