@@ -708,13 +708,49 @@ PW: 12345
 <br>
 
 ## 14. 샘플 이미지
-| 보드 간편 생성 |
+| 보드 간편 생성 및 핀 저장 |
 |:---:|
-| |
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/14bbf9b6-a2ec-48ec-8e13-08e418b24c90">|
 
-| 장소 검색 후 핀 저장 |
+
+| 핀 상세보기 및 저장 |
 |:---:|
-| |
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/da46714f-b3ed-40e0-b8ef-699b4d7347d8">|
+
+
+| 정렬 기능 및 댓글 작성, 삭제 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/72d40a5d-a236-47cc-8fc9-c222c4665c60">|
+
+
+| 실시간 알림 및 조회 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/9ebf3cce-7194-471b-8930-651118df4c21">|
+
+
+| 프로필 수정 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/0c29c61f-5cb6-4a56-8ec0-82b74696bac5">|
+
+
+| 핀 목록 조회 및 코멘트 작성, 삭제 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/c2855f2e-27c8-4f2e-bfc0-7fbdf6d418cb">|
+
+
+| 팔로우, 언팔로우 및 다른 유저가 좋아요한 보드 목록, 특정 태그가 연결된 보드 목록 조회 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/4ccb84da-46d6-4661-a200-c82dd7b1687b">|
+
+
+| 특정 태그가 연결된 보드 모든 목록 조회 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/3eca96cc-0a17-42fa-baf2-eab57a4c4aee">|
+
+
+| 보드 수정 |
+|:---:|
+|<img width="900px" alt="image" src="https://github.com/inslog94/FavSpot/assets/43246395/c3f9ae98-6e44-4bc7-b896-3da5bfc1e539">|
 
 
 <br>
