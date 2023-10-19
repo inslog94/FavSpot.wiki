@@ -57,12 +57,12 @@
 
 ## 2. 배포 URL
 ### URL
-**http:// ~~~**
+**http://favspot.site**
 
 ### Test Account
 ```
-ID:
-PW:
+ID: test@email.com
+PW:12345
 ```
 <br>
 
