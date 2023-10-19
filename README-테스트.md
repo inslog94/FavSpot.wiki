@@ -62,7 +62,7 @@
 ### Test Account
 ```
 ID: test@email.com
-PW:12345
+PW: 12345
 ```
 <br>
 
