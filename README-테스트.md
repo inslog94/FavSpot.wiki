@@ -582,13 +582,13 @@ PW: 12345
 
 ## 13. API 명세서
 ### URL
-**http://.../schema/swagger-ui/**
+**http://favspot.site:8000/schema/swagger-ui/**
 
 ### DRF-Spectacular를 활용한 Swagger UI
 <img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/30a5c809-d84a-45e8-8524-d828e6605d80">
 
 ### 1. (예시1) Board 생성 API
-- URL: `http://127.0.0.1:8000/schema/swagger-ui/#/board/board_create/`
+- URL: http://favspot.site:8000/schema/swagger-ui/#/board/board_create/
 - Method: POST
 - Description: 새로운 보드를 생성합니다. <br>
 요청 본문에는 'title' 필드 값이 반드시 포함되어야 합니다. <br>
@@ -626,7 +626,7 @@ PW: 12345
 ```
 
 ### 2. (예시2) Pin 생성 API
-- URL: `http://127.0.0.1:8000/schema/swagger-ui/#/pin/pin_create/`
+- URL: http://favspot.site:8000/schema/swagger-ui/#/pin/pin_create/
 - Method: POST
 - Description: 새로운 핀을 생성하거나, 이미 그 장소에 대한 핀이 생성되어 있는 경우 지정해준 보드에 핀을 저장합니다. 이 때 핀 코멘트를 함께 생성합니다. <br>
 요청 본문에는 'board_id', 'category', 'place_id', 'title', 'new_address', 'old_address', 'lat_lng' 필드가 반드시 포함되어야 합니다. <br>
@@ -681,7 +681,7 @@ PW: 12345
 ```
 
 ### 3. (예시3) Notification 목록 조회 API
-- URL: `http://127.0.0.1:8000/schema/swagger-ui/#/notification/notification_retrieve/`
+- URL: http://favspot.site:8000/schema/swagger-ui/#/notification/notification_retrieve/
 - Method: GET
 - Description: 본인이 수신한 알림 목록을 조회합니다. <br>
 알림은 본인을 누군가가 팔로우했을 때, 본인의 보드에 누군가가 댓글을 남기거나 좋아요를 했을 때, 본인이 좋아요한 다른 유저의 보드에 새롭게 핀이 추가되었을 때 django-signal을 통해 생성되고 수신됩니다. <br>
