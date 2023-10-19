@@ -31,7 +31,7 @@
 
 ### 고도화 기간
 #### 정규 프로젝트 기간 이후 미흡했던 부분을 개선하고 더욱 완성도 있는 프로젝트를 위해 추가적인 기능 구현, 리팩토링을 위한 시간을 가졌습니다.
-<img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/7ab36c2e-a484-4c7f-a69a-cdc83a51f6db">
+<img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/ac8696a0-1ca9-4797-a27f-2b003bca9380">
 
 <br>
 
