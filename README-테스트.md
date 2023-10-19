@@ -27,7 +27,7 @@
 
 ## 프로젝트 기간
 ### 정규 프로젝트 기간
-<img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/13cf8f98-f5de-47fa-b02b-0f2214139c95">
+<img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/7a7e3d60-bb28-4930-81de-26b47265d343">
 
 ### 고도화 기간
 #### 정규 프로젝트 기간 이후 미흡했던 부분을 개선하고 더욱 완성도 있는 프로젝트를 위해 추가적인 기능 구현, 리팩토링을 위한 시간을 가졌습니다.
