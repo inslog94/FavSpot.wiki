@@ -304,6 +304,8 @@ PW: 12345
 * 📖 [231011 개발일지](https://github.com/inslog94/FavSpot/wiki/231011-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 📖 [231012 개발일지](https://github.com/inslog94/FavSpot/wiki/231012-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 📖 [231013 개발일지](https://github.com/inslog94/FavSpot/wiki/231013-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* 📖 [231016 개발일지](https://github.com/inslog94/FavSpot/wiki/231016-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* 📖 [231017 개발일지](https://github.com/inslog94/FavSpot/wiki/231017-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 <br>
 
@@ -335,7 +337,8 @@ PW: 12345
 * 🔧 [231011 TIL](https://github.com/inslog94/FavSpot/wiki/231011-TIL)
 * 🔧 [231012 TIL](https://github.com/inslog94/FavSpot/wiki/231012-TIL)
 * 🔧 [231013 TIL](https://github.com/inslog94/FavSpot/wiki/231013-TIL)
-
+* 🔧 [231016 TIL](https://github.com/inslog94/FavSpot/wiki/231016-TIL)
+* 🔧 [231017 TIL](https://github.com/inslog94/FavSpot/wiki/231017-TIL)
 <br>
 
 ## 8. 협업 방식
