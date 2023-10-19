@@ -587,10 +587,9 @@ PW: 12345
 
 
 ## 13. API 명세서
-### URL
-**http://favspot.site:8000/schema/swagger-ui/**
-
 ### DRF-Spectacular를 활용한 Swagger UI
+URL: http://favspot.site:8000/schema/swagger-ui/ 
+
 <img width="900px" src="https://github.com/inslog94/FavSpot/assets/43246395/30a5c809-d84a-45e8-8524-d828e6605d80">
 
 ### 1. (예시1) Board 생성 API
