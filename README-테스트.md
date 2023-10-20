@@ -333,6 +333,7 @@ PW: 12345
 * 📖 [231013 개발일지](https://github.com/inslog94/FavSpot/wiki/231013-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 📖 [231016 개발일지](https://github.com/inslog94/FavSpot/wiki/231016-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * 📖 [231017 개발일지](https://github.com/inslog94/FavSpot/wiki/231017-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* 📖 [231019-20 개발일지](https://github.com/inslog94/FavSpot/wiki/231020-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 <br>
 
