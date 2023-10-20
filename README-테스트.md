@@ -366,6 +366,7 @@ PW: 12345
 * 🔧 [231013 TIL](https://github.com/inslog94/FavSpot/wiki/231013-TIL)
 * 🔧 [231016 TIL](https://github.com/inslog94/FavSpot/wiki/231016-TIL)
 * 🔧 [231017 TIL](https://github.com/inslog94/FavSpot/wiki/231017-TIL)
+* 🔧 [231019-20 TIL](https://github.com/inslog94/FavSpot/wiki/231020-TIL)
 <br>
 
 ## 8. 협업 방식
