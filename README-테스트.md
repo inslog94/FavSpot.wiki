@@ -529,68 +529,273 @@ PW: 12345
 
 ## 12. 기능 설계
 ### 12-1. [BE] URL / Method 기능 설계
-|Function|Method|URL|
-|------|---|---|
-|**User**|||
-|소셜 로그인|POST|user/auth/|
-|로그인|POST|user/login/|
-|회원가입|POST|user/signup/|
-|유저정보 조회|GET|user/\<int:pk>/|
-|내 정보 조회|GET|user/me/|
-|프로필 수정|PATCH|user/me/|
-|팔로우|POST|user/follows/|
-|팔로우 삭제|DELETE|user/follows/\<int:pk>/|
-|팔로우 리스트 조회|GET|user/\<int:pk>/following/|
-|팔로잉 리스트 조회|GET|user/\<int:pk>/follower/|
-|**Pin**|||
-|핀 상세정보 조회|GET|pin/\<str:place_id>/|
-|핀 생성|POST|pin/|
-|핀 수정|PUT|pin/content/\<int:pk>/|
-|핀 삭제|DELETE|pin/content/\<int:pk>/|
-|**Board**|||
-|보드 전체 목록 조회|GET|board/|
-|보드 상세정보 조회|GET|board/\<int:pk>/|
-|보드 생성|POST|board/|
-|보드 수정|PUT|board/\<int:pk>/|
-|보드 삭제|DELETE|board/\<int:pk>/|
-|보드 댓글 작성|POST|board/\<int:pk>/comment/|
-|보드 댓글 삭제|DELETE|board/comment/\<int:pk>/|
-|보드 좋아요 등록|POST|board/\<int:pk>/like/|
-|보드 좋아요 해제|DELETE|board/like/\<int:pk>/|
-|좋아요 등록한 보드 목록 조회|GET|board/like/|
-|보드 검색|GET|board/search/|
-|특정 태그가 등록된 보드 목록 조회|GET|board/\<int:pk>\/tag/|
-|**Notification**|||
-|알림 목록 조회|GET|notification/|
-|알림 삭제|DELETE|notification/\<int:pk>/|
-|알림 읽음 처리|POST|notification/\<int:pk>/read/|
+<table>
+  <tr>
+    <th>Function</th>
+    <th>Method</th>
+    <th>URL</th>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center;"><strong>User</strong></th>
+  </tr>
+  <tr>
+    <td>소셜 로그인</td>
+    <td>POST</td>
+    <td>user/auth/</td>
+  </tr>
+  <tr>
+    <td>로그인</td>
+    <td>POST</td>
+    <td>user/login/</td>
+  </tr>
+  <tr>
+    <td>회원가입</td>
+    <td>POST</td>
+    <td>user/signup/</td>
+  </tr>
+  <tr>
+    <td>유저정보 조회</td>
+    <td>GET</td>
+    <td>user/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>내 정보 조회</td>
+    <td>GET</td>
+    <td>user/me/</td>
+  </tr>
+  <tr>
+    <td>프로필 수정</td>
+    <td>PATCH</td>
+    <td>user/me/</td>
+  </tr>
+  <tr>
+    <td>팔로우</td>
+    <td>POST</td>
+    <td>user/follows/</td>
+  </tr>
+  <tr>
+    <td>팔로우 삭제</td>
+    <td>DELETE</td>
+    <td>user/follows/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>팔로우 리스트 조회</td>
+    <td>GET</td>
+    <td>user/&lt;int:pk&gt;/following/</td>
+  </tr>
+  <tr>
+    <td>팔로잉 리스트 조회</td>
+    <td>GET</td>
+    <td>user/&lt;int:pk&gt;/follower/</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center;"><strong>Pin</strong></th>
+  </tr>
+  <tr>
+    <td>핀 상세정보 조회</td>
+    <td>GET</td>
+    <td>pin/&lt;str:place_id&gt;/</td>
+  </tr>
+  <tr>
+    <td>핀 생성</td>
+    <td>POST</td>
+    <td>pin/</td>
+  </tr>
+  <tr>
+    <td>핀 수정</td>
+    <td>PUT</td>
+    <td>pin/content/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>핀 삭제</td>
+    <td>DELETE</td>
+    <td>pin/content/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center;"><strong>Board</strong></th>
+  </tr>
+  <tr>
+    <td>보드 전체 목록 조회</td>
+    <td>GET</td>
+    <td>board/</td>
+  </tr>
+  <tr>
+    <td>보드 상세정보 조회</td>
+    <td>GET</td>
+    <td>board/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>보드 생성</td>
+    <td>POST</td>
+    <td>board/</td>
+  </tr>
+  <tr>
+    <td>보드 수정</td>
+    <td>PUT</td>
+    <td>board/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>보드 삭제</td>
+    <td>DELETE</td>
+    <td>board/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>보드 댓글 작성</td>
+    <td>POST</td>
+    <td>board/&lt;int:pk&gt;/comment/</td>
+  </tr>
+  <tr>
+    <td>보드 댓글 삭제</td>
+    <td>DELETE</td>
+    <td>board/comment/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>보드 좋아요 등록</td>
+    <td>POST</td>
+    <td>board/&lt;int:pk&gt;/like/</td>
+  </tr>
+  <tr>
+    <td>보드 좋아요 해제</td>
+    <td>DELETE</td>
+    <td>board/like/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>좋아요 등록한 보드 목록 조회</td>
+    <td>GET</td>
+    <td>board/like/</td>
+  </tr>
+  <tr>
+    <td>보드 검색</td>
+    <td>GET</td>
+    <td>board/search/</td>
+  </tr>
+  <tr>
+    <td>특정 태그가 등록된 보드 목록 조회</td>
+    <td>GET</td>
+    <td>board/&lt;int:pk&gt;/tag/</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center;"><strong>Notification</strong></th>
+  </tr>
+  <tr>
+    <td>알림 목록 조회</td>
+    <td>GET</td>
+    <td>notification/</td>
+  </tr>
+  <tr>
+    <td>알림 삭제</td>
+    <td>DELETE</td>
+    <td>notification/&lt;int:pk&gt;/</td>
+  </tr>
+  <tr>
+    <td>알림 읽음 처리</td>
+    <td>POST</td>
+    <td>notification/&lt;int:pk&gt;/read/</td>
+  </tr>
+</table>
+
+<br>
 
 ### 12-2. [FE] 페이지 구상 및 기능 설계
-|페이지|위치|기능|
-|---|---|---|
-|**Main**|||
-|메인 페이지|/|[지도에서 키워드 검색 후 마커 / 결과 목록에서 특정 장소 클릭] <br> - 상세보기 버튼 <br> - 핀 생성 버튼 <br> - 보드 간편생성 버튼 <br> [보드 목록] <br> - 검색 키워드가 보드의 이름 또는 태그에 포함되는 보드 목록 조회 <br> - 정렬 드롭다운 클릭 시 최신순 / 좋아요순 / 핀개수 순으로 정렬|
-|**User**|||
-|로그인|header|소셜 로그인(카카오, 구글) 기능|
-|회원가입|header|중복 이메일, 비밀번호 규칙 등 여러 가지 예외 처리 기능|
-|유저 정보|header| 내 보드 목록 조회 및 보드 생성 버튼 <br> [프로필 사이드바] <br> - 프로필 조회 <br> - 프로필 수정 버튼(타인-팔로우 버튼) <br> - 팔로우/팔로워 리스트 버튼(개수) <br> - 핀 콘텐츠 리스트 버튼 <br> - 좋아요한 보드 리스트 버튼|
-|프로필 수정|header, 프로필 사이드바|닉네임, 사진 등은 자유롭게 변경, 비밀번호 변경 시 기존 비밀번호 입력 필요|
-|팔로우/팔로워 리스트|프로필 사이드바|제공되는 데이터에 따라 팔로우/팔로워 목록 조회 기능, 팔로우/언팔로우 기능|
-|**Pin**|||
-|핀 상세정보 조회 모달|메인페이지, 보드 상세정보 페이지, 핀 코멘트 목록 페이지|- 핀 상세정보 표기 <br> - 그 장소의 정적 지도 <br> - 핀 생성(저장) 버튼 <br> - 본인 핀 콘텐츠 삭제 버튼 <br> - 핀 생성시 핀 콘텐츠(사진/짧은 글) 작성 기능|
-|핀 콘텐츠 리스트|프로필 사이드바|- 자신이 작성한 핀 콘텐츠 목록 조회 <br> - 핀 이름 클릭시 상세정보 조회 모달 <br> - 수정/삭제 버튼|
-|**Board**|||
-|보드 생성 모달|유저 정보 페이지|- 보드 이름 및 공개 여부 설정 <br> - 보드 태그 추가|
-|보드 상세정보|메인페이지, 유저 정보 페이지|- 보드 정보 (보드 이름, 작성자, 작성 시간, 좋아요 개수, 태그, 공개 여부) <br> - 보드에 포함된 핀들이 찍혀있는 지도 <br> - 좋아요 적용/해제 버튼 및 로그인된 유저의 좋아요 등록 여부 <br> - 보드 수정/삭제 버튼 <br> - 핀 목록 <br> - 댓글 목록 및 본인 댓글 삭제 버튼 <br> - 댓글 작성란|
-|보드 수정 모달|보드 상세정보 페이지|- 보드 이름 수정 <br> - 보드 태그 추가/삭제 <br> - 공개 여부 수정 <br> - 해당 보드에 등록된 핀 삭제|
-|좋아요한 보드 리스트|프로필 사이드바|본인 또는 다른 유저가 좋아요를 등록한 보드 목록 조회|
-|특정 태그 포함하는 보드 목록|보드 상세정보 페이지|특정 태그를 포함하는 모든 보드 목록 조회|
-|특정 태그 포함하는 본인/다른 유저 보드 목록|유저 정보 페이지|특정 태그를 포함하는 본인/다른 유저의 보드 목록 조회|
-|**Notification**|||
-|알림 리스트|header|- 본인이 받은 알림 목록 표기 <br> - 클릭으로 관련 페이지 이동 및 읽음 처리 <br> - 체크박스를 통한 다중 삭제 및 읽음 버튼|
+<table>
+  <tr>
+    <th>페이지</th>
+    <th>위치</th>
+    <th>기능</th>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center; font-weight: bold;">Main</th>
+  </tr>
+  <tr>
+    <td>메인 페이지</td>
+    <td>/</td>
+    <td>[지도에서 키워드 검색 후 마커 / 결과 목록에서 특정 장소 클릭] <br> - 상세보기 버튼 <br> - 핀 생성 버튼 <br> - 보드 간편생성 버튼 <br> [보드 목록] <br> - 검색 키워드가 보드의 이름 또는 태그에 포함되는 보드 목록 조회 <br> - 정렬 드롭다운 클릭 시 최신순 / 좋아요순 / 핀개수 순으로 정렬</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center; font-weight: bold;">User</th>
+  </tr>
+  <tr>
+    <td>로그인</td>
+    <td>header</td>
+    <td>소셜 로그인(카카오, 구글) 기능</td>
+  </tr>
+  <tr>
+    <td>회원가입</td>
+    <td>header</td>
+    <td>중복 이메일, 비밀번호 규칙 등 여러 가지 예외 처리 기능</td>
+  </tr>
+  <tr>
+    <td>유저 정보</td>
+    <td>header</td>
+    <td> 내 보드 목록 조회 및 보드 생성 버튼 <br> [프로필 사이드바] <br> - 프로필 조회 <br> - 프로필 수정 버튼(타인-팔로우 버튼) <br> - 팔로우/팔로워 리스트 버튼(개수) <br> - 핀 콘텐츠 리스트 버튼 <br> - 좋아요한 보드 리스트 버튼</td>
+  </tr>
+  <tr>
+    <td>프로필 수정</td>
+    <td>header, 프로필 사이드바</td>
+    <td>닉네임, 사진 등은 자유롭게 변경, 비밀번호 변경 시 기존 비밀번호 입력 필요</td>
+  </tr>
+  <tr>
+    <td>팔로우/팔로워 리스트</td>
+    <td>프로필 사이드바</td>
+    <td>제공되는 데이터에 따라 팔로우/팔로워 목록 조회 기능, 팔로우/언팔로우 기능</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center; font-weight: bold;">Pin</th>
+  </tr>
+  <tr>
+    <td>핀 상세정보 조회 모달</td>
+    <td>메인페이지, 보드 상세정보 페이지, 핀 코멘트 목록 페이지</td>
+    <td>- 핀 상세정보 표기 <br> - 그 장소의 정적 지도 <br> - 핀 생성(저장) 버튼 <br> - 본인 핀 콘텐츠 삭제 버튼 <br> - 핀 생성시 핀 콘텐츠(사진/짧은 글) 작성 기능</td>
+  </tr>
+  <tr>
+    <td>핀 콘텐츠 리스트</td>
+    <td>프로필 사이드바</td>
+    <td>- 자신이 작성한 핀 콘텐츠 목록 조회 <br> - 핀 이름 클릭시 상세정보 조회 모달 <br> - 수정/삭제 버튼</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center; font-weight: bold;">Board</th>
+  </tr>
+  <tr>
+    <td>보드 생성 모달</td>
+    <td>유저 정보 페이지</td>
+    <td>- 보드 이름 및 공개 여부 설정 <br> - 보드 태그 추가</td>
+  </tr>
+  <tr>
+    <td>보드 상세정보</td>
+    <td>메인페이지, 유저 정보 페이지</td>
+    <td>- 보드 정보 (보드 이름, 작성자, 작성 시간, 좋아요 개수, 태그, 공개 여부) <br> - 보드에 포함된 핀들이 찍혀있는 지도 <br> - 좋아요 적용/해제 버튼 및 로그인된 유저의 좋아요 등록 여부 <br> - 보드 수정/삭제 버튼 <br> - 핀 목록 <br> - 댓글 목록 및 본인 댓글 삭제 버튼 <br> - 댓글 작성란</td>
+  </tr>
+  <tr>
+    <td>보드 수정 모달</td>
+    <td>보드 상세정보 페이지</td>
+    <td>- 보드 이름 수정 <br> - 보드 태그 추가/삭제 <br> - 공개 여부 수정 <br> - 해당 보드에 등록된 핀 삭제</td>
+  </tr>
+  <tr>
+    <td>좋아요한 보드 리스트</td>
+    <td>프로필 사이드바</td>
+    <td>본인 또는 다른 유저가 좋아요를 등록한 보드 목록 조회</td>
+  </tr>
+  <tr>
+    <td>특정 태그 포함하는 보드 목록</td>
+    <td>보드 상세정보 페이지</td>
+    <td>특정 태그를 포함하는 모든 보드 목록 조회</td>
+  </tr>
+  <tr>
+    <td>특정 태그 포함하는 본인/다른 유저 보드 목록</td>
+    <td>유저 정보 페이지</td>
+    <td>특정 태그를 포함하는 본인/다른 유저의 보드 목록 조회</td>
+  </tr>
+  <tr>
+    <th colspan="3" style="text-align:center; font-weight: bold;">Notification</th>
+  </tr>
+  <tr>
+    <td>알림 리스트</td>
+    <td>header</td>
+    <td>- 본인이 받은 알림 목록 표기 <br> - 클릭으로 관련 페이지 이동 및 읽음 처리 <br> - 체크박스를 통한 다중 삭제 및 읽음 버튼</td>
+  </tr>
+</table>
 
 <br><br>
-
 
 ## 13. API 명세서
 ### DRF-Spectacular를 활용한 Swagger UI
