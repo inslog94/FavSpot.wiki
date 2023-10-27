@@ -66,3 +66,4 @@
 * [231017 TIL](https://github.com/inslog94/FavSpot/wiki/231017-TIL)
 * [231019-20 TIL](https://github.com/inslog94/FavSpot/wiki/231019%E2%80%9020-TIL)
 * [231023-24 TIL](https://github.com/inslog94/FavSpot/wiki/231023%E2%80%9024-TIL)
+* [231026-27 TIL](https://github.com/inslog94/FavSpot/wiki/231026%E2%80%9027-TIL)
